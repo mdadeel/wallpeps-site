@@ -1,0 +1,13 @@
+# Wallpeps · robots.txt
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# Let Pinterest and Google pull full size images for rich pins and image search.
+User-agent: Pinterest
+Allow: /img/
+
+User-agent: Pinterestbot
+Allow: /img/
+
+Sitemap: https://wallpeps.vercel.app/sitemap.xml
